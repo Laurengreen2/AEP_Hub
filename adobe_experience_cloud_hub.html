@@ -771,7 +771,7 @@
 <script>
 // ── Data ──────────────────────────────────────────────────────────────────────
 
-const DASHBOARD_DATE = '2026-12-09'; // ISO date this was last generated
+const DASHBOARD_DATE = '2026-12-11'; // ISO date this was last generated
 
 const PRODUCTS = [
   { id: 'analytics',           name: 'Adobe Analytics',           color: '#3b82f6', url: 'https://experienceleague.adobe.com/en/docs/analytics/release-notes/latest' },
@@ -1136,17 +1136,58 @@ const RELEASE_DATA = [
 
   {
     id: 'target',
-    title: "Adobe Target 26.12.1: Coworker Menus Added to Audiences and Offers Libraries",
-    version: "26.12.1",
+    title: "Adobe Target 26.12.2: Actionable Priorities Page, AI Insights Recommendations, Feed Diagnostics",
+    version: "26.12.2",
     date: "December 2026",
     rawDate: "2026-12-01",
-    summary: "Target 26.12.1 (scheduled December 10, 2026) adds an Ask Coworker menu to the Audiences and Code Offers libraries for explaining, improving, and checking usage of audiences and offers. Release 26.11.1 (November 12) added a Review my live tests button and Ask Coworker menu to the Activities list.",
+    summary: "Target 26.12.2 (December 11, 2026) adds an Actionable priorities page under Activities that surfaces tests needing decisions, test candidates, and unused audiences, plus recommendations in the AI Insights banner and better Recommendations feed upload diagnostics. Release 26.12.1 (December 3) added Ask Coworker menus to the Audiences and Code Offers libraries.",
     features: [
-      { name: "Coworker Menu in Audiences Library", description: "Ask Coworker to explain audience rules, create an improved copy, find duplicate or overlapping audiences, and check where an audience is used.", status: "GA" },
-      { name: "Coworker Menu in Code Offers Library", description: "Ask Coworker to check offers for errors, write A/B variants, personalize for audiences, copy to another workspace, and check usage.", status: "GA" },
-      { name: "Coworker Entry Points in Activities List", description: "A Review my live tests button and per-activity Ask Coworker menu let Coworker review live activities or answer questions about one (26.11.1).", status: "GA" }
+      { name: "Actionable Priorities Page", description: "New Activities > Actionable priorities page shows daily-analyzed cards with Needs attention, Test Candidates, and Cleanup tabs, with Coworker help to diagnose or design tests.", status: "GA" },
+      { name: "Recommendations in AI Insights Banner", description: "The Activity status banner on the AI Insights tab of eligible manual A/B activities now shows status, recommendations, and warnings; advice is informational only.", status: "GA" },
+      { name: "Recommendations Feed Test Connection and Upload Errors", description: "A Test Connection button, failure causes, failed-item reasons for partial imports, and upload history make feed problems easier to resolve.", status: "GA" },
+      { name: "Coworker Menu in Audiences Library", description: "Ask Coworker to explain audience rules, create an improved copy, find duplicate or overlapping audiences, and check where an audience is used (26.12.1).", status: "GA" },
+      { name: "Coworker Menu in Code Offers Library", description: "Ask Coworker to check offers for errors, write A/B variants, personalize for audiences, copy to another workspace, and check usage (26.12.1).", status: "GA" },
+      { name: "Coworker Entry Points in Activities List", description: "A Review my live tests button and per-activity Ask Coworker menu let Coworker review live activities or answer questions about one (26.11.1).", status: "GA" },
+      { name: "Fix: Segment Overlap in Automated Segment Reports", description: "Fixed segment details overlapping and becoming unreadable in the side panel of automated segments reports.", status: "GA" }
     ],
     category_tags: ["AI", "UI"]
+  },
+
+  {
+    id: 'aem',
+    title: "AEM Cloud Service 2026.12.0: Content Advisor Extension GA, Coworker Replication Troubleshooting, Java 25",
+    version: "2026.12.0",
+    date: "December 2026",
+    rawDate: "2026-12-01",
+    summary: "The 2026.12.0 release (December 10, 2026) makes the Content Advisor browser extension generally available, adds read-only Coworker troubleshooting for publishing and replication failures, and previews a Composite data type for Content Fragments. Forms gains Coworker-driven Interactive Communications authoring and XDP templates, while notices cover Java 25 upgrades, new CDN egress IPs, and the 2027 Java API removals.",
+    features: [
+      { name: "Content Advisor Browser Extension", description: "Brings AEM Content Advisor asset recommendations and Dynamic Media renditions into AEM, Adobe apps, and third-party web apps with no setup.", status: "GA" },
+      { name: "Replication Troubleshooting in CX Enterprise Coworker", description: "Natural-language, read-only skill that explains publishing and replication failures and recommends corrective actions.", status: "GA" },
+      { name: "Java 25 Support", description: "Lower environments upgrade to the Java 25 runtime from early January 2027; all environments by May 2027; building with Java 25 is optional.", status: "GA" },
+      { name: "Composite Data Type for Content Fragments", description: "Groups related fields into repeatable lists stored inside the fragment so GraphQL and OpenAPIs deliver them in one response.", status: "Beta" },
+      { name: "AI-Powered Digital Rights Management", description: "AI extracts usage rights from license documents into metadata with confidence scores; available to selected North America customers, broader GA planned January 2027.", status: "Limited Availability" },
+      { name: "Dynamic Media Template Component in AJO", description: "Native component to add and personalize Dynamic Media templates, including layered PSDs and countdown timers, in the Journey Optimizer email editor.", status: "Limited Availability" },
+      { name: "Dynamic Media OpenAPI: Attribute-Based Secure Delivery", description: "Metadata-driven and IMS-based rules restrict asset delivery to permitted users and groups; others receive a 404.", status: "Limited Availability" },
+      { name: "Dynamic Media OpenAPI: Barcode and QR Code Delivery", description: "Generates barcode and QR code images on demand via hosted URLs, with request parameter locking; enablement via support ticket.", status: "Limited Availability" },
+      { name: "Content Automation Skill: Background Removal", description: "Remove image backgrounds through natural-language prompts in Coworker Chat, powered by Firefly Services APIs.", status: "Beta" },
+      { name: "Dynamic Media OpenAPI: Video Interactivity", description: "Authors add chapters and text, image, and card overlays to videos, delivered with the new Video Viewer.", status: "Beta" },
+      { name: "Dynamic Media: Video Engagement Report", description: "Per-video views, impressions, watch time, completion rate, and engagement score delivered as a monthly CSV.", status: "Beta" },
+      { name: "Dynamic Media: Operations and Error Report", description: "Reports delivery requests, smart crops, video encodes, and templates created, and surfaces failed delivery URLs.", status: "Beta" },
+      { name: "Dynamic Media Template: Auto Translate", description: "AI translates template text to create locale variants from one master while preserving design.", status: "Beta" },
+      { name: "Multi-Portal Content Hub", description: "Tailored Content Hub experiences per brand or business unit with centrally managed content.", status: "Beta" },
+      { name: "Content Supply Chain Agents", description: "CSC Blueprint and Integration agents map content supply chains and implement governed content and metadata movement between systems.", status: "Beta" },
+      { name: "UI Extensibility for Assets View", description: "Developer extension points for customizing Assets View, with a GenAI extension generation tool for participants.", status: "Beta" },
+      { name: "Assets Sourcing Portal", description: "Self-service portal for collecting assets and metadata from external contributors without AEM Assets access.", status: "Limited Availability" },
+      { name: "Additional Asset Types in Adobe Express Integration", description: "Adds video up to 4.5 GB and .m4a audio plus existing InDesign, mov, mp3, and gif support in the Assets plugin for Express.", status: "Beta" },
+      { name: "Interactive Communications Authoring in CX Coworker", description: "Create and edit customer communications such as statements and notices through natural-language requests, including binding fields to a data model.", status: "GA" },
+      { name: "Exclude File Attachments from Submission PDF", description: "Adaptive Forms authors can leave uploaded attachments out of the Document of Record to reduce PDF size.", status: "GA" },
+      { name: "XDP Templates and Fragments in IC Editor", description: "Create and edit XDP templates and fragments in Forms Manager and the IC Editor without Designer, with data binding and PDF preview.", status: "GA" },
+      { name: "New Adobe-Managed CDN Egress IPs", description: "New egress IP addresses added January 11, 2027; allowlists must include all ranges in the public IP list.", status: "GA" },
+      { name: "Built-in New Relic APM Integration Disabled", description: "Disabled December 8, 2026 in favor of OpenTelemetry.", status: "GA" },
+      { name: "CDN Log Forwarding Defaults", description: "CDN logs forward by default to Amazon S3, Dynatrace, and New Relic starting January 28, 2027 unless disabled.", status: "GA" },
+      { name: "2027 Removal of Deprecated Java APIs", description: "Deprecated APIs removed from the SDK March 30, 2027; Cloud Manager pauses deployments April 27 and fails them June 15, 2027.", status: "GA" }
+    ],
+    category_tags: ["AI", "Integration", "Performance", "Deprecation", "Security", "UI"]
   },
 
   {
@@ -1223,36 +1264,6 @@ const RELEASE_DATA = [
       { name: "People List Journey Actions", description: "Add or remove people from static people lists through account and person journeys.", status: "GA" }
     ],
     category_tags: ["Data", "UI", "Integration"]
-  },
-
-  {
-    id: 'aem',
-    title: "AEM Cloud Service 2026.11.0: LLM Apps, Unified Assets Insights, Java 25 Support",
-    version: "2026.11.0",
-    date: "November 2026",
-    rawDate: "2026-11-01",
-    summary: "The 2026.11.0 release (November 19, 2026) brings Adobe LLM Apps for publishing AEM Sites experiences into ChatGPT and Claude, a unified Assets Insights dashboard, Brand Aware Metadata, and AI-powered Digital Rights Management. Forms gains Coworker-driven Interactive Communications authoring, and Java 25 is supported. Platform notices cover new CDN egress IPs, the move from New Relic APM to OpenTelemetry, and removal of deprecated Java APIs. Next feature release 2026.12.0 is planned for December 10.",
-    features: [
-      { name: "Adobe LLM Apps", description: "Generate interactive apps from an existing website and publish them to ChatGPT and Claude (Gemini to follow), with events flowing to Analytics and CJA.", status: "GA" },
-      { name: "Composite Data Type for Content Fragments", description: "Group related fields and repeat them as a list inside a fragment, delivered in one GraphQL/OpenAPI response.", status: "Beta" },
-      { name: "Unified Insights Dashboard for AEM Assets", description: "Single dashboard for asset usage, team activity, and performance across Author, Content Hub, Dynamic Media, and Content Advisor.", status: "GA" },
-      { name: "Brand Aware Metadata", description: "AI generates custom metadata on upload or reprocessing using a brand prompt library with playground and prompt optimizer.", status: "GA" },
-      { name: "Content Advisor Integration in Figma", description: "AEM Assets Connector for Figma now uses the embedded Content Advisor experience for browsing, importing, and exporting assets.", status: "GA" },
-      { name: "Adobe Express Integration Updates", description: "Open read-only assets in Express to save variants elsewhere, free Express membership access, and Illustrator (.ai) support in the Assets plugin.", status: "GA" },
-      { name: "Frame.io Integration", description: "Export assets or folders from Frame.io V4 directly into AEM Assets.", status: "GA" },
-      { name: "Content Automation by Firefly Services", description: "Operations now run on Photoshop API V2 including auto-tone, auto-straighten, and Lightroom presets; add-on renamed.", status: "GA" },
-      { name: "Content Hub Public Link Sharing and Governance", description: "Share multiple assets and collections via editable public links with password, expiration, revocation, and branded recipient pages.", status: "GA" },
-      { name: "Content Hub Enhanced Asset Browsing", description: "Select all, customizable card size, and list view for search results.", status: "GA" },
-      { name: "AI-powered Digital Rights Management", description: "Extracts usage rights from license documents into metadata with confidence scores; GA planned January 2027.", status: "Limited Availability" },
-      { name: "Dynamic Media Template Component in AJO", description: "Add and personalize Dynamic Media templates, including countdown timers, directly in the AJO email editor.", status: "Limited Availability" },
-      { name: "Secure Delivery with Attribute-based Access Control", description: "Metadata-driven and IMS-based restrictions limit Dynamic Media OpenAPI asset delivery to permitted users or groups.", status: "Limited Availability" },
-      { name: "Barcode and QR Code Delivery", description: "Generate barcode and QR code images on demand via hosted URLs with request parameter locking.", status: "Limited Availability" },
-      { name: "Content Automation Agentic Skills: Background Removal", description: "Run background removal through natural-language prompts in Coworker Chat powered by Firefly Services APIs.", status: "Beta" },
-      { name: "Content Advisor Browser Extension", description: "Use Content Advisor in any web application with zero setup, region-aware suggestions, and rendition selection.", status: "Beta" },
-      { name: "Java 25 Support", description: "Build and runtime support via the SDK and opt-in runtime configuration ahead of planned environment upgrades.", status: "GA" },
-      { name: "Platform Change Notices", description: "New Adobe-managed CDN egress IPs, New Relic APM to OpenTelemetry transition, and removal of deprecated Java APIs.", status: "GA" }
-    ],
-    category_tags: ["AI", "Integration", "Performance", "Deprecation", "Data"]
   },
 
   {
